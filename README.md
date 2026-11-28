@@ -17,6 +17,9 @@ Een snelle en mobielvriendelijke score-calculator voor het populaire bordspel Ca
 ### 📖 [OnlineBijbelverklaring.nl](https://onlinebijbelverklaring.nl/)
 Toegankelijke bijbelteksten en verklaringen voor iedereen. Een open-source project gericht op het democratiseren van religieus onderwijs. Bevat bijbelverklaringen geschreven vanuit een Reformatorisch standpunt en de verklaring van de Galatenbrief van Luther.
 
+### 📖 [Grabbr](Grabbr.html)
+Grabbr maakt screenshots snel en praktisch: venster of gebied vastleggen, annoteren, blur of pixelate toepassen, OCR gebruiken en direct naar je klembord.
+
 ## 💼 Over mij
 
 **Hobby**: Ik hou ervan om techniek in te zetten voor handige oplossingen. 
