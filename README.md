@@ -17,7 +17,7 @@ Een snelle en mobielvriendelijke score-calculator voor het populaire bordspel Ca
 ### 📖 [OnlineBijbelverklaring.nl](https://onlinebijbelverklaring.nl/)
 Toegankelijke bijbelteksten en verklaringen voor iedereen. Een open-source project gericht op het democratiseren van religieus onderwijs. Bevat bijbelverklaringen geschreven vanuit een Reformatorisch standpunt en de verklaring van de Galatenbrief van Luther.
 
-### ![Grabbr](images/grabbr.png) [Grabbr](Grabbr.html)
+### ![Grabbr](images/grabbr-icon-md.png) [Grabbr](Grabbr.html)
 Grabbr is een screenshot- en annotatietool voor macOS en Windows. Grabbr maakt screenshots snel en praktisch: venster of gebied vastleggen, annoteren, blur of pixelate toepassen, OCR gebruiken en direct naar je klembord.
 
 ## 💼 Over mij
