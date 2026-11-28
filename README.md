@@ -8,16 +8,16 @@ Mijn projecten zijn volledig **open-source** omdat ik ervan overtuigd ben dat ke
 
 ## 🚀 Mijn Projecten
 
-### 🚴 [Fietsmaatje](./fietsmaatje/)
+### 🚴 Fietsmaatje
 De ideale companion voor wielrenners. Controleer het weer, krijg slim kledingadvies, vind drinkwaterpunten en analyseer je Strava-sessies—alles in één app.
 
-### 🏔️ [Cascadia Calculator](./cascadia-calculator/)
+### 🏔️ Cascadia Calculator
 Een snelle en mobielvriendelijke score-calculator voor het populaire bordspel Cascadia. Perfect voor spelers die vlot willen tellen zonder papier.
 
-### 📖 [OnlineBijbelverklaring.nl](https://onlinebijbelverklaring.nl/)
+### 📖 OnlineBijbelverklaring.nl
 Toegankelijke bijbelteksten en verklaringen voor iedereen. Een open-source project gericht op het democratiseren van religieus onderwijs. Bevat bijbelverklaringen geschreven vanuit een Reformatorisch standpunt en de verklaring van de Galatenbrief van Luther.
 
-### ![Grabbr](images/grabbr-icon-md-25.png) [Grabbr](Grabbr.html)
+### ![Grabbr](images/grabbr-icon-md-25.png) Grabbr
 Grabbr is een screenshot- en annotatietool voor macOS en Windows. Grabbr maakt screenshots snel en praktisch: venster of gebied vastleggen, annoteren, blur of pixelate toepassen, OCR gebruiken en direct naar je klembord.
 
 ## 💼 Over mij
